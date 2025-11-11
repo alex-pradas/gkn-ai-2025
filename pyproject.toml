@@ -1,0 +1,13 @@
+[project]
+name = "word-embedding-playground"
+version = "0.1.0"
+description = "A simple playground for exploring word embeddings and vector arithmetic"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.28.0",
+    "gensim>=4.3.0",
+    "numpy>=1.24.0",
+]
+
+[tool.uv]
+dev-dependencies = []
